@@ -20,7 +20,7 @@
     {
       "file": "src/api/api/index.js",
       "description": "## Configure the API to use the Authentication Middleware\nNow, let's configure the API to use the middleware for all requests. \n\nHere, we'll add the following code by selecting the **Insert Code** link:\n\n``` jsx\n// 👆 public routes above 👆\napp.use(auth());\n// 👇 private routes below 👇\n```\n\nThis middleware `auth()` function will require requests to all the routes that come after it to be authorized by the Auth0 Authorization Server. In this case, only authorized requests to `/reports` route will be successful. But how does this work? The middleware `authO()` function references the audience specified in Web App's `.env` file (in this case, `https://expenses-api`), and only authorizes requests with valid a Access Tokens with the audience `https://expenses-api`. \n",
-      "line": 50,
+      "line": 52,
       "selection": {
         "start": {
           "line": 50,
